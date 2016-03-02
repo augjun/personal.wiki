@@ -5,13 +5,14 @@ working experience:
 
 skills:
     database: oracle 12c, sql server2014, mysql5
-    scripting: ant, python, maven, batch, powershell, wmi, 
+    scripting: ant, python2.7, maven3.0.3, batch, powershell4, wmi, 
     programing: java, html5, ajax, apache mina,
     os: linux administration,
     container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache
 useful tools:
     mornitoring: nagios, zabbix
     proxy: cntlm
-    knowledge share: atlassian jira, atlassian wiki, mediawiki
-    management: jenkins, puppet, citrix netscaler
-    ftp: ipswitch
+    knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki
+    management: jenkins1.580, puppet2.7, citrix netscaler10
+    ftp: ipswitch7.7
+    other: keystoreexplorer, portecle, openssl, wireshark, nmap
