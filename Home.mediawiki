@@ -18,7 +18,7 @@ useful tools:
     reporting: sonarqube4.5.6, fortify, 
     mornitoring: nagios, zabbix
     proxy: cntlm
-    knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki
+    knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki, sharepoint
     management: jenkins1.580, puppet2.7, citrix netscaler10
     ftp: ipswitch7.7
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
