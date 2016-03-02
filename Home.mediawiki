@@ -8,7 +8,7 @@ skills:
     scripting: ant, python, maven, batch, powershell, wmi, 
     programing: java, html5, ajax, apache mina,
     os: linux administration,
-    container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8
+    container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache
 useful tools:
     mornitoring: nagios, zabbix
     proxy: cntlm
