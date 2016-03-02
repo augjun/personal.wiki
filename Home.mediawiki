@@ -22,3 +22,5 @@ useful tools:
     management: jenkins1.580, puppet2.7, citrix netscaler10
     ftp: ipswitch7.7
     other: keystoreexplorer, portecle, openssl, wireshark, nmap
+useful website:
+    http://www.freepasswordgenerator.com/
