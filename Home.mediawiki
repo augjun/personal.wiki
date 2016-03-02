@@ -25,3 +25,4 @@ useful tools:
 useful website:
     http://www.freepasswordgenerator.com/
     https://forge.puppetlabs.com/
+    http://docs.ipswitch.com/WS_FTP_Server7/help/index.htm
