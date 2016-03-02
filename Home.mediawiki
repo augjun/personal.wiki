@@ -3,7 +3,9 @@ Welcome to the personal wiki!
 
 working experience:
 
-product: riskorigins2.0->riskorigins4.0.5, riskanalyst6.3
+products: 
+    riskorigins2.0->riskorigins4.0.5
+    riskanalyst6.3
 
 skills:
     database: oracle 12c, sql server2014, mysql5
