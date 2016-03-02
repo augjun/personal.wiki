@@ -10,6 +10,8 @@ skills:
     os: linux administration,
     container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache
 useful tools:
+    repository: sonatype nexus1.9.2, nuget
+    reporting: sonarqube4.5.6, fortify, 
     mornitoring: nagios, zabbix
     proxy: cntlm
     knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki
