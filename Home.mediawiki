@@ -24,3 +24,4 @@ useful tools:
     other: keystoreexplorer, portecle, openssl, wireshark, nmap
 useful website:
     http://www.freepasswordgenerator.com/
+    https://forge.puppetlabs.com/
