@@ -21,7 +21,7 @@ useful tools:
     knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki
     management: jenkins1.580, puppet2.7, citrix netscaler10
     ftp: ipswitch7.7
-    other: keystoreexplorer, portecle, openssl, wireshark, nmap
+    other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
 useful website:
     http://www.freepasswordgenerator.com/
     https://forge.puppetlabs.com/
