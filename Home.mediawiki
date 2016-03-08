@@ -50,19 +50,28 @@ working experience:
         参与数字电视电子政务频道的建设，包括内容提取、流程整理、开发等；负责标书专利的书写
     2006.04-2006.07	广州天剑计算机系统工程有限公司	开发部	实习工程师
         参与测控机床ERP系统的开发；负责采购流程模块的编写
+training: 
+    2011年	麦思博（MSUP）有限公司	软件配置管理SCM最佳实践培训
+    2012年	麦思博（MSUP）有限公司	SCRUM敏捷开发过程产品经理和项目管理方向
+    2013年	麦思博（MSUP）有限公司	大数据Hadoop/NoSQL的技术与实践
+    2015年      https://app.pluralsight.com/id/
 skills:
     database: oracle 12c, sql server2014, mysql5
-    scripting: ant, python2.7, maven3.0.3, batch, powershell4, wmi, 
-    programing: java, html5, ajax, apache mina,
-    os: linux administration,
-    container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache
+    scripting: python, ant, batch, shell, powershell, wmi, php, 
+    programing: java,Socket,XML, multi-thread, JSP、JSTL、Servlet、JSF、Hibernate、Spring, Javascript、AJAX、JQuery, MINA, OSGI, 
+    testing: robotframework，selenium
+    os: linux administration, windows administration
+    container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache, jetty
+    installer: antinstaller, NSIS, installshield
+    software engine: agile-scrum, UML
 useful tools:
     repository: sonatype nexus1.9.2, nuget
     reporting: sonarqube4.5.6, fortify, 
     mornitoring: nagios, zabbix
     proxy: cntlm
     knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki, sharepoint
-    management: jenkins1.580, puppet2.7, citrix netscaler10
+    continuous management: jenkins1.580, puppet2.7, chef，CruiseControl, citrix netscaler10, maven, ivy, rally
+    scm: perforce, svn, git
     ftp: ipswitch7.7
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
 useful website:
