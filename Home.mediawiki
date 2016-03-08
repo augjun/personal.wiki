@@ -2,7 +2,10 @@
 products: 
     riskorigins2.0->riskorigins4.0.5
     riskanalyst6.3
-
+education:
+    2005.9～2007.7      中山大学    软件学院    硕士
+    2001.9～2005.7	烟台大学	计算机学院	本科
+    2002.9～2004.7	烟台大学	工商管理学院	辅修 
 skills:
     database: oracle 12c, sql server2014, mysql5
     scripting: ant, python2.7, maven3.0.3, batch, powershell4, wmi, 
