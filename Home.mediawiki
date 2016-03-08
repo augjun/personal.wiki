@@ -1,23 +1,27 @@
 
-products: 
+products:
     riskorigins2.0->riskorigins4.0.5
     riskanalyst6.3
+    dashboard
 education:
     2005.9～2007.7      中山大学    软件工程           硕士
     2001.9～2005.7	烟台大学	   计算机科学与技术    本科
     2002.9～2004.7	烟台大学	   工商管理	     辅修
 working experience:
     2015.07-2016.x	穆迪信息咨询（深圳）有限公司 Enterprise Risk Solutions(ERS) Devops-application operation工程师
-        1、support existing, maintain existing, and implement new hosted applications and environments
-        2、Automation in server configuration management and orchastration
-        3、Monitoring and response management
-        4、Disaster Recovery (data center migration and annual DR exercise)
+        1、管理和维护现有系统环境和新环境(support existing, maintain existing, and implement new hosted applications and environments)
+        2、设计与实现自动化服务器配置与管理(Automation in server configuration management and orchestration)
+        3、维护监控系统，并通过反馈解决问题 (Monitoring and response management)
+        4、灾难备份与恢复管理Disaster Recovery (data center migration and annual DR exercise)
+        most are external product environment
     2010.11-2015.07	穆迪信息咨询（深圳）有限公司 Enterprise Risk Solutions(ERS) build工程师
-        1、负责ERS部门旗下产品RiskFoundation Product Suite之RiskOrigins，RiskAnalyst,Dashboard标准部分和定制产品的构件、集成与发布；
-        2、设计、实现并维护构建与部署流水线，维护软件的基础设施、各类环境以及各个版本；
-        3、负责制定和规范产品的开发流程，使用工具、编写脚本实现软件过程的自动化，改进部署流水线； 
-        4、制定代码审查规范，为管理者提供代码质量报告，如fortify，sonar； 
-        5、为穆迪内部和外部用户提供技术支持并解决用户使用产品过程中所遇到问题 
+        1、负责ERS Credit Assessment and Origination (CAO) team的RiskFoundation Product Suite之RiskOrigins，RiskAnalyst,Dashboard标准部分和客户定制部分的构件、集成与发布；
+        2、维护和管理软件生态系统的基础设施、各类应用程序环境以及源代码各个版本（refine source code control practices with the development, quality assurance, project management teams）；
+        3、设计、实现并维护构建与部署流水线，制定和规范产品的开发流程，使用工具、编写脚本实现软件过程的自动化，改进部署流水线；(Design, develop, document and maintain scripts for automated builds and release for projects)
+        4、制定代码审查规范，为管理者提供代码质量报告，如fortify，sonar, review board； 
+        5、为穆迪内部和外部用户提供技术支持并解决用户使用产品过程中所遇到问题(Troubleshoot internal and client-specific software, database, and network issues)
+        6、与全球其他国家build team协同工作，优化标准集成方案和实践（Collaborate with other members of the global build and development team in the organization to define best practices）
+        most are internal ci, qa, regression environment
     2007.07-2010.07	迅雷网络技术有限责任公司	网游开发部	Java开发工程师
         1、负责迅雷网游部门服务器程序的开发部署与维护，如分布式网游帐号库服务器，冲值服务器，游游服务器，PV统计服务器，下载统计服务器，HTTP容器等； 
         2、负责迅雷网游部门WEB后台程序的开发与维护,如网游联合运营管理后台，单点登陆系统，服务器监控与管理系统； 
