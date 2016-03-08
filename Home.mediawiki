@@ -7,8 +7,11 @@ education:
     2001.9～2005.7	烟台大学	   计算机科学与技术    本科
     2002.9～2004.7	烟台大学	   工商管理	     辅修
 working experience:
-    2015.07-2016.x	穆迪信息咨询（深圳）有限公司 Enterprise Risk Solutions(ERS) devops-application operation工程师
-
+    2015.07-2016.x	穆迪信息咨询（深圳）有限公司 Enterprise Risk Solutions(ERS) Devops-application operation工程师
+        1、support existing, maintain existing, and implement new hosted applications and environments
+        2、Automation in server configuration management and orchastration
+        3、Monitoring and response management
+        4、Disaster Recovery (data center migration and annual DR exercise)
     2010.11-2015.07	穆迪信息咨询（深圳）有限公司 Enterprise Risk Solutions(ERS) build工程师
         1、负责ERS部门旗下产品RiskFoundation Product Suite之RiskOrigins，RiskAnalyst,Dashboard标准部分和定制产品的构件、集成与发布；
         2、设计、实现并维护构建与部署流水线，维护软件的基础设施、各类环境以及各个版本；
