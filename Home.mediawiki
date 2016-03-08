@@ -1,24 +1,4 @@
 
-products:
-    riskorigins2.0->riskorigins4.0.5
-    riskanalyst6.3
-    dashboard
-    CreditEdge EDF XML Service: https://services.creditedge.com/edf2_0/services
-    Creditedge 2.0: http://new.creditedge.com
-    CreditMark: https://mizuho.creditmark.moodyskmv.com
-    filesender: https://filesender.moodysanalytics.com/FileSenderApplication/TestFileSenderApp.aspx
-    RiskCalc:  http://riskcalc.moodysrms.com; siteadmin.moodyskmv.com; beta-batch-riskcalc-old.moodyskmv.com
-    RiskCalc batch:  https://batch-riskcalc.moodysrms.com/services/internal/RiskCalcService.svc
-    RiskCalc Plus: https://riskcalcplus.moodysanalytics.com
-    RiskCalc Small Business: https://smallbiz.moodysanalytics.com/services/internal/RiskCalcSmallBusiness.svc
-    UMPQUA:  https://umpqua-sa.moodysanalytics.com/MAUIWeb/
-    RiskAnalyst-EVAL:  http://riskanalyst-eval.moodyskmv.com
-    RiskAnalyst-SALES: http://riskanalyst-sales.moodyskmv.com
-    LossCalc:  http://losscalc.moodyskmv.com; http://beta-losscalc.moodyskmv.com; http://lc-ui-qa.kmv.com 
-    CMM:  http://services.rcp-cmm.moodysanalytics.com/services/cmm/Cmm.svc
-    CME:  http://www.moodyscmm.com
-    Ampega Hosted RF :  http://ra-sfo.moodys.com/RiskFrontier/Ampega
-
 
 education:
     2005.9～2007.7      中山大学    软件工程           硕士
@@ -74,6 +54,26 @@ useful tools:
     scm: perforce, svn, git
     ftp: ipswitch7.7
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
+
+products:
+    riskorigins2.0->riskorigins4.0.5
+    riskanalyst6.3
+    dashboard
+    CreditEdge EDF XML Service: https://services.creditedge.com/edf2_0/services
+    Creditedge 2.0: http://new.creditedge.com
+    CreditMark: https://mizuho.creditmark.moodyskmv.com
+    filesender: https://filesender.moodysanalytics.com/FileSenderApplication/TestFileSenderApp.aspx
+    RiskCalc:  http://riskcalc.moodysrms.com; siteadmin.moodyskmv.com; beta-batch-riskcalc-old.moodyskmv.com
+    RiskCalc batch:  https://batch-riskcalc.moodysrms.com/services/internal/RiskCalcService.svc
+    RiskCalc Plus: https://riskcalcplus.moodysanalytics.com
+    RiskCalc Small Business: https://smallbiz.moodysanalytics.com/services/internal/RiskCalcSmallBusiness.svc
+    UMPQUA:  https://umpqua-sa.moodysanalytics.com/MAUIWeb/
+    RiskAnalyst-EVAL:  http://riskanalyst-eval.moodyskmv.com
+    RiskAnalyst-SALES: http://riskanalyst-sales.moodyskmv.com
+    LossCalc:  http://losscalc.moodyskmv.com; http://beta-losscalc.moodyskmv.com; http://lc-ui-qa.kmv.com 
+    CMM:  http://services.rcp-cmm.moodysanalytics.com/services/cmm/Cmm.svc
+    CME:  http://www.moodyscmm.com
+    Ampega Hosted RF :  http://ra-sfo.moodys.com/RiskFrontier/Ampega
 useful website:
     http://www.freepasswordgenerator.com/
     https://forge.puppetlabs.com/
