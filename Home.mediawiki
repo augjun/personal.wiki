@@ -69,7 +69,7 @@ useful tools:
     ftp: ipswitch7.7
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
 
-products in moodys:
+products in moody's:
     riskorigins2.0->riskorigins4.0.5
     riskanalyst6.3
     dashboard
