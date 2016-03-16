@@ -58,6 +58,7 @@ skills:
     container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache, jetty
     installer: antinstaller, NSIS, installshield
     software engine: agile-scrum, UML
+    cloud: microsoft azure
 useful tools:
     repository: sonatype nexus1.9.2, nuget
     reporting: sonarqube4.5.6, fortify, 
