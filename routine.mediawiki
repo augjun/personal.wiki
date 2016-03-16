@@ -6,3 +6,4 @@ useful website:
     #https://pypi.python.org/pypi/ez_setup
     https://bootstrap.pypa.io/ez_setup.py
     https://pypi.python.org/pypi/pip#downloads
+    https://manage.windowsazure.com
