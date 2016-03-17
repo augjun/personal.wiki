@@ -9,3 +9,4 @@ useful website:
     https://azure.microsoft.com/zh-cn/documentation/articles/vpn-gateway-point-to-site-create/
     https://manage.windowsazure.com
     http://nagios.sourceforge.net/docs/3_0/configmain.html
+    https://assets.nagios.com/downloads/nagioscore/docs/nagioscore/3/en/configmain.html
