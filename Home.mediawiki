@@ -65,9 +65,10 @@ useful tools:
     mornitoring: nagios, zabbix
     proxy: cntlm
     knowledge share: atlassian jira7.0.5, atlassian confluence5.9.3, mediawiki, sharepoint
-    continuous management: jenkins1.580, puppet2.7, chef，CruiseControl, citrix netscaler10, maven, ivy, rally
+    continuous management: jenkins1.580, puppet2.7, chef，CruiseControl,  maven, ivy, rally
     scm: perforce, svn, git
     ftp: ipswitch7.7
+    load balancer: citrix netscaler10, HAProxy
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
 
 products in moody's:
