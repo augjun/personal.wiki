@@ -6,5 +6,6 @@ useful website:
     #https://pypi.python.org/pypi/ez_setup
     https://bootstrap.pypa.io/ez_setup.py
     https://pypi.python.org/pypi/pip#downloads
+    https://azure.microsoft.com/zh-cn/documentation/articles/vpn-gateway-point-to-site-create/
     https://manage.windowsazure.com
     http://nagios.sourceforge.net/docs/3_0/configmain.html
