@@ -1,10 +1,4 @@
  Zabbix SF Server Install Document
-Skip to end of metadata
-
-    Created by Black, Iain, last modified about 17 hours ago
-
-Go to start of metadata
-Zabbix SF Install - SF1-LBZBX701;
 
 Contents
 Zabbix SF Install - SF1-LBZBX701;
