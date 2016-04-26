@@ -1,3 +1,9 @@
+userful tools:
+    ansible
+    saltstack
+    kibana
+    puppet
+    powershell
 useful website:
     http://www.freepasswordgenerator.com/
     https://forge.puppetlabs.com/
