@@ -1,14 +1,12 @@
 userful tools:
-    ansible
-    saltstack
-    kibana
-    puppet
-    powershell
+    trello-vs online
+    zendesk-jira
+    logstash-ms system center-kibana-new relic
+    chef-salt-puppet-ansible-powershell
     github
-    vagrant
-    codenvy
+    codenvy-vagrant
     teamcity-travis-jenkins
- 
+    cloudeformation-packer-docker-octopusdeploy-go
 useful website:
     http://www.freepasswordgenerator.com/
     https://forge.puppetlabs.com/
