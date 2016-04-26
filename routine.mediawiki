@@ -27,3 +27,5 @@ useful website:
     http://share.zabbix.com/
     http://www.zabbix.org/wiki/Docs/howto/ssl_certificate_check
     https://www.ssllabs.com
+    http://circleci.com/
+    https://hub.docker.com/
