@@ -5,6 +5,10 @@ userful tools:
     puppet
     powershell
     github
+    vagrant
+    codenvy
+    teamcity-travis-jenkins
+ 
 useful website:
     http://www.freepasswordgenerator.com/
     https://forge.puppetlabs.com/
