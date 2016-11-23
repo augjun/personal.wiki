@@ -60,6 +60,7 @@ skills:
     software engine: agile-scrum, UML
     cloud: microsoft azure
 useful tools:
+    ldap: ApacheDirectoryStudio, openldap
     log analysis:elk (elasticsearch, logstash, kibana)
     repository: sonatype nexus1.9.2, nuget
     reporting: sonarqube4.5.6, fortify, 
