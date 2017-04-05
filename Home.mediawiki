@@ -58,7 +58,7 @@ skills:
     container: tomcat7, jboss-eap-6.2, weblogic12c, websphere8.5, iis8, apache, jetty
     installer: antinstaller, NSIS, installshield
     software engine: agile-scrum, UML
-    cloud: microsoft azure
+    cloud: microsoft azure, amazon AWS, openstack
 useful tools:
     ldap: ApacheDirectoryStudio, openldap
     log analysis:elk (elasticsearch, logstash, kibana)
@@ -72,6 +72,8 @@ useful tools:
     ftp: ipswitch7.7
     load balancer: citrix netscaler10, HAProxy
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
+    automation: puppet, saltstack, fabric, ansible,chef, foreman
+    virtualization: docker
 
 products in moody's:
     riskorigins2.0->riskorigins4.0.5
