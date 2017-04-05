@@ -73,7 +73,7 @@ useful tools:
     load balancer: citrix netscaler10, HAProxy
     other: keystoreexplorer, portecle, openssl, wireshark, nmap, mremote
     automation: puppet, saltstack, fabric, ansible,chef, foreman
-    virtualization: docker
+    virtualization: docker, vagrant, virtual box
 
 products in moody's:
     riskorigins2.0->riskorigins4.0.5
