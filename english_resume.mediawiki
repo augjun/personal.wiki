@@ -1,0 +1,77 @@
+RESUME
+Personal profile:
+Name:	zhu, zhijun	Gender:	male
+Birth:	1983.8	Country: 	China
+Graduate institutions: Sun Yat-sen University	Education:	Master degree
+Major:	software engineering	English proficiency: CET-6
+Email:	mylovefriend123@163.com	Phone:  +8613632602507
+
+Job intention:
+Devops engineer,  Java devopler
+
+Education background:
+
+2005.9～2007.7	Sun Yat-sen University	software engineering	Master
+2001.9～2005.7	Yantai University	computer science&technology	Graduate
+2002.9～2004.7	Yantai University	business administration		Minor
+Working experience:
+2015.07-present	Moody’s Analytics  Enterprise Risk Solutions(ERS)	Sr. Devops engineer
+        1．support existing, maintain existing, and implement new hosted applications and environments, such as erswiki, ersjira, riskFrontier, ftp and other on-line product
+        2．Automation in server configuration management and orchestration; using jenkin+puppet+python
+        3. Monitoring and response management; include but not limited to VM, website, certificate; using tools like zabbix
+        4．Disaster Backup and Recovery management for moody’s external web site;
+        5．Network and website trouble shooting 
+2010.11-2015.07	Moody’s Analytics	Enterprise Risk Solutions(ERS)	build&release engineer
+        1. continuous build, integration and release for local products including but not limited to RiskOrigins which base on java, RiskAnalyst which base on .net 
+        2. source code management, binary artifact management, dependency management, package management and distribution using different tools and script
+        3. design, implement and maintain deployment pipeline; define and manage the process of software development; coordinate with QA and SE to ensure continuous delivery of qualified product; 
+        4. define rules of  code review specification and provide code quality report for architecture group, using tools like fortify, sonarqube
+        5. providing technical support for clients internally and externally  when they encountered problem
+        6. coorperation with other devops team from France in standard Integration of all our products
+2007.07-2010.07	Thunder Network Technology  Netgames department	java developer
+        1．Responsible for Server program development; including but not limited to, distributed online account database server, PV server server, statistics server, download statistics server, HTTP container;  
+        2．Responsible for Web program development; including but not limited to, union operation of web game platform in thunder,  server monitoring and management system; 
+        3．Responsible for framework tool program development like  Settlement computing program, spider program,  freemaker code generation program 
+Skills:
+ 	Familiar with the process, roles, pattern of the agile scrum; Familiar with continuous integration, continuous delivery, and automation in build and deployment;
+ 	Familiar with continous integration tool like jenkins, know about cruisecontrol, teamcity
+ 	Familiar with python, powershell,sql, ant, batch, shell, know about perl,php, nant, wmi
+ 	Familiar with container like weblogic，WebSphere，tomcat，jboss, iis, know about jetty
+ 	Familiar with maintenance technology of database like oracle, mysql, know about sql server
+ 	Familiar with popular linux management command， windows management command 
+ 	Familiar with scouce code control system like perforce，git, SVN 
+ 	Familiar with MAVEN,sonatype nexus, know about OSGI，ivy
+ 	Familiar with centralized management tool like puppet(foreman), know about ansible，fabric,saltstack, chef
+ 	Familiar with mornitoring tool like zabbix, know about nagios,grafana
+ 	Familiar with configuration of Loadbalance tool like citrix  netscaler,nginx,haproxy,lvs, keepalived  know about squid, heartbeat
+ 	Know about docker，elk（elasticsearch, logstash, kibana）
+ 	Know about cloud technology such as microsoft azure, amazon AWS
+ 	Fanimiliar with packaging tool like antinstaller, know about NSIS, installshield
+ 	Familiar with the management of atlassian confluence wiki, jira , ipswitch ftp，know about bitbucket, mediawiki, sharepoint
+ 	Familiar with network diagnostic tool likewireshark, tcpdump, fiddle, nmap; know about openssl, ldap
+ 	Familiar with java language, especially good at Multithreading, high concurrency technology; familiar with NIO framework MINA, know about netty, know about TCP/IP, HTTP protocol
+ 	Familiar with object-oriented programming technology, know about the frequently-used design patter in GOF; know about c/c++;
+ 	Familiar with JSP、JSTL、Servlet、JSF、Hibernate、Spring mvc
+ 	Familiar with Javascript、AJAX、JQuery、RegExp、CSS, know about nodejs,html5
+ 	Familiar with UML, familiar with process of software engineer, familiar with visio
+ 	Know about technology in testing automation such as robotframework，selenium 
+ 	Know about Accounting, management, financial management, management information systems, quality management, economics
+Training：
+2011	MSUP	Software configuration management best practice training
+2012	MSUP	SCRUM agile development process 
+2013	MSUP	The technology and practice of big data with Hadoop/NoSQL
+Award record:
+
+2006年	outstanding Intern In Xunlei
+2002年	Excellence Award No. 1 in Yantai University
+2002年	good in study, attitude and health honor in Yantai University
+knowledge structure:
+Master Program：
+	The modern network protocol and advanced programming; database technology; data warehouse and data mining; software requirements analysis and system design; CMM practice; software project management; distributed computing technology; object-oriented technology and methods; new generation of telecommunication network and application services; information security technology; information engineering supervision
+graduate Program：
+C/C++ program design;  microcontroller technology; programmable controller; digital logic; circuit principle; signal processing principle; communication principle; system analysis and control; analog electronic technology; numerical analysis; data ;tructure; database principle; operating system, computer network; computer composition principle; compiling principle, computer interface technology, computer architecture and the compilation of program design, algorithm design, software engineering
+Minor Program：
+	Management, microeconomics, accounting, financial management, production management, quality management, marketing, management information systems, capital operation
+Self evaluation：
+
+Have a passion for new technology, willing to accept new challenges, assiduously, innovative; honest, cheerful, good with people, have excellent language skills, good team spirit and work ability; work hard, a high degree of enthusiasm and strong sense of responsibility.
