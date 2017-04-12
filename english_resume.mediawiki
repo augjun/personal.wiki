@@ -1,3 +1,4 @@
+RESUME
 Personal profile:
 Name:	zhu, zhijun	Gender:	male
 Birth:	1983.8	Country: 	China
@@ -31,6 +32,16 @@ Working experience:
         1．Responsible for Server program development; including but not limited to, distributed online account database server, PV server server, statistics server, download statistics server, HTTP container;  
         2．Responsible for Web program development; including but not limited to, union operation of web game platform in thunder,  server monitoring and management system; 
         3．Responsible for framework tool program development like  Settlement computing program, spider program,  freemaker code generation program 
+Project example:
+Item 1: developing and deploying a registered account server
+Question: game department need to develop and maintain a separate account registration system for thunder, it should be operated stand-alone. to avoid excessive pressure to the thunder download center library user server, and game users and thunder download center library users need to seamlessly connected but run separately. Required to support high concurrency, server security and stability; it provide functions include but not limited to user account registration, change the password, modify data, support the temporary password, blacklist management, activation code management.
+Solution: The server based on the Mina framework, the network data layer  use ProtocolDecoder and then passed to Handler to handle the request, it will passed to different Command to process from different keyword, after that passed the result with ProtocolEncoder to the client. The server is based on multi-threading, and also with NIO MINA framework, the server will have good performance. Database system uses mysql, split the user into 10000 tables, we use master-slave backup mechanism, cache using memcached. The communication protocol adopts the private protocol, and the system uses AES to encrypt the data.
+Item 2: build a pipeline for RiskOrigins standards and custom products
+Question: RiskOrigins is a financial management system. The system is implemented by JAVA, the software run  non-independently. the specific components include: reporting service, riskanalyst, mart, MAUIWeb, Dashboard, FAS, Fermat, taskserver/client; other components implemented by the Singapore team, the France team, other Shenzhen development group, the whole system adopts asp.net, c#, c++, Java language for development, Java component the need to support WebSphere, Weblogic, tomat middleware, JBoss; middleware required to support the Linux platform, and different Windows version, database using oracle.
+Solution: using Jenkins as a continuous integration server, perforce for the source version control management, nexus repository as a product warehouse, the file system as the installation package storage warehouse. All configuration items are required to do a version control. RO product should frequently do continuous integration and all components should do regular standard integration; on the database backend, using the divide rule way, each module was developed independently, by compiling the packaging system it will finally loaded and reassembled, and we get the installation package. The system needs to integrate all components and redistribute them to existing environments such as CI, QA, test verification, regression, etc.. All installation environments need to be verified before deployment. The system is composed of multi steps, no matter which one is failed, the system will alert and notify the relevant group.
+Item 3: do a disaster excersice for the Single Oblige production environment
+Question: the production environment and disaster backup environment system was in DMZ network, but belong to different data center, a set of SO environment consists of many modules, service was distributed in different VM services, IIS, and Jboss was used, different services have different cluster server. Database using the master-slave way, using SQL Server
+Solution: In the Moody’s network, login to the Jump server, the database read and write mode should be switched, database should be offline and data copied, Internal and external DNS should be switched. all application servers should be switched. after all changes taking effect, and Test passed, we roll back to the production environment.
 Skills:
  	Familiar with the process, roles, pattern of the agile scrum; Familiar with continuous integration, continuous delivery, and automation in build and deployment;
  	Familiar with continous integration tool like jenkins, know about cruisecontrol, teamcity
@@ -38,16 +49,16 @@ Skills:
  	Familiar with container like weblogic，WebSphere，tomcat，jboss, iis, know about jetty
  	Familiar with maintenance technology of database like oracle, mysql, know about sql server
  	Familiar with popular linux management command， windows management command 
- 	Familiar with scouce code control system like perforce，git, SVN 
+ 	Familiar with scouce code control system like perforce，git, SVN, know about bitbucket
  	Familiar with MAVEN,sonatype nexus, know about OSGI，ivy
  	Familiar with centralized management tool like puppet(foreman), know about ansible，fabric,saltstack, chef
  	Familiar with mornitoring tool like zabbix, know about nagios,grafana
- 	Familiar with configuration of Loadbalance tool like citrix  netscaler,nginx,haproxy,lvs, keepalived  know about squid, heartbeat
+ 	Familiar with configuration of Loadbalance tool like citrix  netscaler,nginx,haproxy , keepalived  know about lvs ,squid, heartbeat
  	Know about docker，elk（elasticsearch, logstash, kibana）
  	Know about cloud technology such as microsoft azure, amazon AWS
  	Fanimiliar with packaging tool like antinstaller, know about NSIS, installshield
  	Familiar with the management of atlassian confluence wiki, jira , ipswitch ftp，know about bitbucket, mediawiki, sharepoint
- 	Familiar with network diagnostic tool likewireshark, tcpdump, fiddle, nmap; know about openssl, ldap
+ 	Familiar with network diagnostic tool like wireshark, tcpdump, fiddle, nmap; know about openssl, ldap
  	Familiar with java language, especially good at Multithreading, high concurrency technology; familiar with NIO framework MINA, know about netty, know about TCP/IP, HTTP protocol
  	Familiar with object-oriented programming technology, know about the frequently-used design patter in GOF; know about c/c++;
  	Familiar with JSP、JSTL、Servlet、JSF、Hibernate、Spring mvc
@@ -73,4 +84,4 @@ Minor Program：
 	Management, microeconomics, accounting, financial management, production management, quality management, marketing, management information systems, capital operation
 Self evaluation：
 
-Have a passion for new technology, willing to accept new challenges, assiduously, innovative; honest, cheerful, good with people, have excellent language skills, good team spirit and work ability; work hard, a high degree of enthusiasm and strong sense of responsibility.
+Have a passion for new technology, willing to accept new challenges, innovative; honest, cheerful, good with people, have excellent language skills, good team spirit and working ability; work hard, a high degree of enthusiasm and strong sense of responsibility.
